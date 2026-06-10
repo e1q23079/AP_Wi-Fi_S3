@@ -2,13 +2,11 @@
 #include <M5Unified.h>
 #include <WiFi.h>
 
-const char SSID[] = "sample";
-const char PASSWORD[] = "samplePassword";
+#include "setting.h"
 
 void setup() {
     // セットアップ
-    auto cfg = M5.config();
-    M5.begin(cfg);
+    M5.begin();
     // アクセスポイント設定
     WiFi.softAP(SSID, PASSWORD);
     // 画面
